@@ -7,6 +7,7 @@ LINE = (
 )
 
 assert 1 <= len(LINE) <= 199, len(LINE)
+assert "\n" not in LINE, "entry must be a single line"
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
